@@ -1,0 +1,26 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "la-rand/booking",
+	"version": "1.0.0",
+	"title": "La Rând booking",
+	"category": "widgets",
+	"icon": "calendar-alt",
+	"description": "A booking button or a booking form from La Rând.",
+	"keywords": [ "booking", "appointment", "salon", "la rand" ],
+	"textdomain": "la-rand",
+	"attributes": {
+		"type": { "type": "string", "enum": [ "button", "inline" ], "default": "button" },
+		"text": { "type": "string", "default": "" },
+		"style": { "type": "string", "enum": [ "button", "plain" ], "default": "button" },
+		"salon": { "type": "string", "default": "" },
+		"network": { "type": "string", "default": "" },
+		"service": { "type": "string", "default": "" },
+		"specialist": { "type": "string", "default": "" }
+	},
+	"supports": {
+		"html": false,
+		"className": true
+	},
+	"editorScript": "la-rand-booking-editor"
+}

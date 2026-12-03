@@ -1,0 +1,285 @@
+# Copyright (C) 2026 La Rând
+# This file is distributed under the GPL v2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: La Rând: Online Booking for Salons 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/la-rand\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-11-30T23:00:49+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: la-rand\n"
+
+#. Plugin Name of the plugin
+#: la-rand.php
+msgid "La Rând: Online Booking for Salons"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: la-rand.php
+msgid "https://larand.md/pro"
+msgstr ""
+
+#. Description of the plugin
+#: la-rand.php
+msgid "Adds online booking from La Rând (larand.md) to your salon website: a floating button, a booking button or link, or a booking form inside a page."
+msgstr ""
+
+#. Author of the plugin
+#: la-rand.php
+#: includes/class-la-rand-settings.php:29
+#: includes/class-la-rand-settings.php:30
+msgid "La Rând"
+msgstr ""
+
+#. Author URI of the plugin
+#: la-rand.php
+msgid "https://larand.md"
+msgstr ""
+
+#: includes/class-la-rand-elementor-widget.php:30
+msgid "La Rând booking"
+msgstr ""
+
+#: includes/class-la-rand-elementor-widget.php:66
+#: blocks/booking/editor.js:156
+msgid "Booking"
+msgstr ""
+
+#: includes/class-la-rand-elementor-widget.php:72
+#: blocks/booking/editor.js:66
+msgid "Form"
+msgstr ""
+
+#: includes/class-la-rand-elementor-widget.php:76
+#: blocks/booking/editor.js:69
+msgid "Booking button"
+msgstr ""
+
+#: includes/class-la-rand-elementor-widget.php:77
+#: blocks/booking/editor.js:70
+msgid "Booking form inside the page"
+msgstr ""
+
+#: includes/class-la-rand-elementor-widget.php:85
+#: includes/class-la-rand-settings.php:56
+#: blocks/booking/editor.js:83
+msgid "Button text"
+msgstr ""
+
+#: includes/class-la-rand-elementor-widget.php:87
+#: includes/class-la-rand-renderer.php:152
+#: includes/class-la-rand-settings.php:140
+#: blocks/booking/editor.js:25
+#: blocks/booking/editor.js:85
+msgid "Book an appointment"
+msgstr ""
+
+#: includes/class-la-rand-elementor-widget.php:95
+#: blocks/booking/editor.js:94
+msgid "Look"
+msgstr ""
+
+#: includes/class-la-rand-elementor-widget.php:99
+#: blocks/booking/editor.js:97
+msgid "Button"
+msgstr ""
+
+#: includes/class-la-rand-elementor-widget.php:100
+#: blocks/booking/editor.js:98
+msgid "Plain link"
+msgstr ""
+
+#: includes/class-la-rand-elementor-widget.php:109
+#: blocks/booking/editor.js:111
+msgid "Salon address (optional)"
+msgstr ""
+
+#: includes/class-la-rand-elementor-widget.php:110
+#: blocks/booking/editor.js:112
+msgid "Leave empty to use the salon from Settings, La Rând."
+msgstr ""
+
+#: includes/class-la-rand-elementor-widget.php:118
+#: blocks/booking/editor.js:132
+msgid "Service number (optional)"
+msgstr ""
+
+#: includes/class-la-rand-elementor-widget.php:126
+#: blocks/booking/editor.js:142
+msgid "Specialist number (optional)"
+msgstr ""
+
+#: includes/class-la-rand-renderer.php:57
+msgid "La Rând: add your salon address in Settings, La Rând."
+msgstr ""
+
+#: includes/class-la-rand-settings.php:51
+msgid "Your salon"
+msgstr ""
+
+#: includes/class-la-rand-settings.php:52
+msgid "Address on La Rând"
+msgstr ""
+
+#: includes/class-la-rand-settings.php:54
+msgid "Floating button"
+msgstr ""
+
+#: includes/class-la-rand-settings.php:55
+msgid "Show on"
+msgstr ""
+
+#: includes/class-la-rand-settings.php:57
+msgid "Position"
+msgstr ""
+
+#: includes/class-la-rand-settings.php:80
+msgid "The address can only have lowercase letters, digits and hyphens, for example oxo-barber-studio."
+msgstr ""
+
+#: includes/class-la-rand-settings.php:129
+msgid "La Rând: online booking"
+msgstr ""
+
+#: includes/class-la-rand-settings.php:130
+msgid "Let your clients book from your website. The booking itself runs on larand.md, and the plugin only puts it on your pages."
+msgstr ""
+
+#: includes/class-la-rand-settings.php:139
+msgid "Put it on a page"
+msgstr ""
+
+#: includes/class-la-rand-settings.php:140
+msgid "Booking button:"
+msgstr ""
+
+#: includes/class-la-rand-settings.php:141
+msgid "Booking form inside the page:"
+msgstr ""
+
+#: includes/class-la-rand-settings.php:143
+msgid "Options:"
+msgstr ""
+
+#: includes/class-la-rand-settings.php:146
+msgid "In the block editor, add the block \"La Rând booking\". In Elementor, use the widget \"La Rând booking\"."
+msgstr ""
+
+#: includes/class-la-rand-settings.php:155
+msgid "Enter the address of your salon (or network) on La Rând."
+msgstr ""
+
+#: includes/class-la-rand-settings.php:156
+msgid "Then, in La Rând, open Panel, \"On your website\", and turn on \"Booking on your website\". Until it is on, the button and the form do not show on your site."
+msgstr ""
+
+#: includes/class-la-rand-settings.php:162
+msgid "A button that stays in the corner of the page and opens the booking. If a page has a booking form inside it, the floating button is not shown there."
+msgstr ""
+
+#: includes/class-la-rand-settings.php:176
+msgid "A salon"
+msgstr ""
+
+#: includes/class-la-rand-settings.php:181
+msgid "A network of salons"
+msgstr ""
+
+#: includes/class-la-rand-settings.php:186
+msgid "Check"
+msgstr ""
+
+#: includes/class-la-rand-settings.php:189
+msgid "Where do I find my address?"
+msgstr ""
+
+#: includes/class-la-rand-settings.php:191
+msgid "Sign in to La Rând, open Panel, then \"On your website\" (larand.md/pro/panou/site). The address is in the installation code, after data-salon=. It is also the last part of your salon link, for example larand.md/s/oxo-barber-studio. For a network, it is the last part of larand.md/r/your-network."
+msgstr ""
+
+#: includes/class-la-rand-settings.php:206
+msgid "All pages"
+msgstr ""
+
+#: includes/class-la-rand-settings.php:207
+msgid "Only the pages I choose"
+msgstr ""
+
+#: includes/class-la-rand-settings.php:208
+msgid "Nowhere (I use the shortcode, block or widget)"
+msgstr ""
+
+#: includes/class-la-rand-settings.php:222
+msgid "Pages"
+msgstr ""
+
+#: includes/class-la-rand-settings.php:230
+msgid "Other pages or posts, by ID (separated by commas)"
+msgstr ""
+
+#: includes/class-la-rand-settings.php:245
+msgid "Leave empty to use the text from your La Rând account."
+msgstr ""
+
+#: includes/class-la-rand-settings.php:256
+msgid "From your La Rând account"
+msgstr ""
+
+#: includes/class-la-rand-settings.php:257
+msgid "Left"
+msgstr ""
+
+#: includes/class-la-rand-settings.php:258
+msgid "Right"
+msgstr ""
+
+#: includes/class-la-rand-settings.php:260
+msgid "The shape of the button is set in La Rând, under \"On your website\"."
+msgstr ""
+
+#: includes/class-la-rand.php:315
+msgid "Settings"
+msgstr ""
+
+#: blocks/booking/editor.js:39
+msgid "The La Rând booking form shows here, on the page."
+msgstr ""
+
+#: blocks/booking/editor.js:122
+msgid "Network address (optional)"
+msgstr ""
+
+#: blocks/booking/block.json
+msgctxt "block title"
+msgid "La Rând booking"
+msgstr ""
+
+#: blocks/booking/block.json
+msgctxt "block description"
+msgid "A booking button or a booking form from La Rând."
+msgstr ""
+
+#: blocks/booking/block.json
+msgctxt "block keyword"
+msgid "booking"
+msgstr ""
+
+#: blocks/booking/block.json
+msgctxt "block keyword"
+msgid "appointment"
+msgstr ""
+
+#: blocks/booking/block.json
+msgctxt "block keyword"
+msgid "salon"
+msgstr ""
+
+#: blocks/booking/block.json
+msgctxt "block keyword"
+msgid "la rand"
+msgstr ""
